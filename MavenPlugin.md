@@ -44,7 +44,8 @@ You can easily verify under maven that the new binary your a creating are still 
 You can run the verification with all rules by using the "com.googlecode.japi.checker.rules.AllRules?" rule, or define which check you want to enable individually.
 
 For a live demo of the plugin feel free to check out the demo repository and run maven:
-MacBookPro:japi-checker.demo wbernard$ mvn verify 
+
+    MacBookPro:japi-checker.demo wbernard$ mvn verify 
     [INFO] Scanning for projects...
     [INFO] ------------------------------------------------------------------------
     [INFO] Building Unnamed - com.googlecode.japi-checker:demo:jar:0.1.0-SNAPSHOT
@@ -67,7 +68,7 @@ MacBookPro:japi-checker.demo wbernard$ mvn verify
     [INFO] [japi-checker:check {execution: check-bc}]
     [INFO] snapshot com.googlecode.japi-checker:reference-test-jar:0.1.0-SNAPSHOT: checking for updates from oss-sonatype-snapshots
     Downloading: https://oss.sonatype.org/content/repositories/snapshots/com/googlecode/japi-checker/reference-test-jar/0.1.0-SNAPSHOT/reference-test-jar-0.1.0-SNAPSHOT.jar
-11K downloaded  (reference-test-jar-0.1.0-SNAPSHOT.jar)
+    11K downloaded  (reference-test-jar-0.1.0-SNAPSHOT.jar)
     [INFO] Checking backward compatibility of com.googlecode.japi-checker:demo:jar:0.1.0-SNAPSHOT against com.googlecode.japi-checker:reference-test-jar:jar:0.1.0-SNAPSHOT:compile
     [ERROR] com/googlecode/japi/checker/tests/PublicClassToFinal.java: The class com/googlecode/japi/checker/tests/PublicClassToFinal has been made final, this breaks inheritance.
     [ERROR] com/googlecode/japi/checker/tests/ClassToAbstract.java: The class com/googlecode/japi/checker/tests/ClassToAbstract has been made abstract.
